@@ -1,2 +1,2 @@
-// The Swift Programming Language
-// https://docs.swift.org/swift-book
+/// SwiftAIRouter is a vendor-neutral routing layer for AI providers.
+public enum SwiftAIRouterModule {}
